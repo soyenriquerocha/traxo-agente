@@ -638,8 +638,8 @@ ${d.sections.includes("whatsapp") ? "  {% section 'whatsapp-cta' %}\n" : ""}</bo
       theme_name: `${d.brand} · Traxo`,
       theme_version: "1.0.0",
       theme_author: "Traxo",
-      theme_documentation_url: "https://github.com/Hainrixz/traxo-agente",
-      theme_support_url: "https://github.com/Hainrixz/traxo-agente/issues",
+      theme_documentation_url: "https://github.com/soyenriquerocha/traxo-agente",
+      theme_support_url: "https://github.com/soyenriquerocha/traxo-agente/issues",
     },
     {
       name: "Colores",

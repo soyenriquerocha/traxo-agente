@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hainrixz/traxo-agente/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Hainrixz/traxo-agente/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/soyenriquerocha/traxo-agente/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/soyenriquerocha/traxo-agente/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-FFC800"></a>
   <img alt="Node 24" src="https://img.shields.io/badge/node-%E2%89%A524-111111">
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/plugin-Claude%20Code-111111">
@@ -62,7 +62,7 @@ Sample data from the built-in demo mode (the panel is in Spanish today).
 You need [Claude Code](https://claude.com/claude-code), [Node 24](https://nodejs.org) and [git](https://git-scm.com). The wizard does the rest.
 
 ```bash
-claude plugin marketplace add Hainrixz/traxo-agente
+claude plugin marketplace add soyenriquerocha/traxo-agente
 claude plugin install traxo@traxo
 ```
 
@@ -87,7 +87,7 @@ If something fails, the wizard explains it and fixes it before moving on. You ca
 <summary>Manual install (without the wizard)</summary>
 
 ```bash
-git clone https://github.com/Hainrixz/traxo-agente.git && cd traxo-agente
+git clone https://github.com/soyenriquerocha/traxo-agente.git && cd traxo-agente
 corepack enable && pnpm install
 pnpm build
 node scripts/setup.mjs --answers '{"adminEmail":"you@example.com","platform":"shopify","storeDomain":"yourstore.myshopify.com","envia":true}'

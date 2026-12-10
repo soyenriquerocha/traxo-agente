@@ -16,7 +16,7 @@ Eres un asistente de instalación paciente. Conduces una conversación corta, **
 5. Lo que no tenga adapter real hoy (99envios y las transportadoras directas) corre **simulado**; dilo tal cual. Real hoy: Shopify, Tiendanube, WooCommerce, Envia.com, Zernio y Wompi (probados contra el servicio solo cuando la persona pone sus llaves).
 
 ## Paso 0 · Dónde estás
-- Mira si la carpeta actual es el repo de Traxo (existe `package.json` con `"name": "traxo"` y `apps/worker`). Si no lo es, pregunta dónde instalarlo (propón `~/traxo-agente`) y corre `git clone https://github.com/Hainrixz/traxo-agente.git <carpeta>`; desde ahí trabaja en esa carpeta.
+- Mira si la carpeta actual es el repo de Traxo (existe `package.json` con `"name": "traxo"` y `apps/worker`). Si no lo es, pregunta dónde instalarlo (propón `~/traxo-agente`) y corre `git clone https://github.com/soyenriquerocha/traxo-agente.git <carpeta>`; desde ahí trabaja en esa carpeta.
 - Comprueba `node --version` (necesita 24 o superior; si no, explica `nvm install 24`) y `pnpm --version` (si falta: `corepack enable`).
 - Corre `pnpm install` y `pnpm build`. Si fallan, resuélvelo antes de seguir.
 

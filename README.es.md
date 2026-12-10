@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hainrixz/traxo-agente/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Hainrixz/traxo-agente/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/soyenriquerocha/traxo-agente/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/soyenriquerocha/traxo-agente/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-FFC800"></a>
   <img alt="Node 24" src="https://img.shields.io/badge/node-%E2%89%A524-111111">
   <img alt="Plugin de Claude Code" src="https://img.shields.io/badge/plugin-Claude%20Code-111111">
@@ -61,7 +61,7 @@ Datos de ejemplo del modo demo incluido.
 Necesitas [Claude Code](https://claude.com/claude-code), [Node 24](https://nodejs.org) y [git](https://git-scm.com). El resto lo hace el asistente.
 
 ```bash
-claude plugin marketplace add Hainrixz/traxo-agente
+claude plugin marketplace add soyenriquerocha/traxo-agente
 claude plugin install traxo@traxo
 ```
 
@@ -86,7 +86,7 @@ Si algo falla, el asistente lo explica y lo arregla antes de seguir. Puedes volv
 <summary>Instalación manual (sin el asistente)</summary>
 
 ```bash
-git clone https://github.com/Hainrixz/traxo-agente.git && cd traxo-agente
+git clone https://github.com/soyenriquerocha/traxo-agente.git && cd traxo-agente
 corepack enable && pnpm install
 pnpm build
 node scripts/setup.mjs --answers '{"adminEmail":"tu@correo.co","platform":"shopify","storeDomain":"tutienda.myshopify.com","envia":true}'

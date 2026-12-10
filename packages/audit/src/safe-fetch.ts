@@ -82,7 +82,7 @@ export async function safeGet(
         redirect: "manual",
         signal: ctl.signal,
         headers: {
-          "User-Agent": "TraxoAudit/0.1 (+https://github.com/Hainrixz/traxo-agente)",
+          "User-Agent": "TraxoAudit/0.1 (+https://github.com/soyenriquerocha/traxo-agente)",
           Accept: "text/html,*/*",
         },
       });

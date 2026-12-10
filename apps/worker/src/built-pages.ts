@@ -28,7 +28,7 @@ export const BUILT_PAGES: BuiltPage[] = [
     description:
       "Landing de estética canina en la Roma, CDMX. Hecha con WebKit Builder (Next.js + Tailwind) y publicada en Vercel.",
     url: "https://claudio-dogs.vercel.app",
-    repo: "https://github.com/Hainrixz/claude-webkit",
+    repo: "https://github.com/soyenriquerocha/claude-webkit",
     shots: { pc: "/paginas/claudio-dogs-pc.jpg", mobile: "/paginas/claudio-dogs-movil.jpg" },
     tools: ["WebKit Builder", "UI/UX Pro Max", "Emil Kowalski", "GitHub"],
     kind: "referencia",

@@ -11,7 +11,7 @@
 Necesitas Node 24 y pnpm (`corepack enable`).
 
 ```bash
-git clone https://github.com/Hainrixz/traxo-agente.git && cd traxo-agente
+git clone https://github.com/soyenriquerocha/traxo-agente.git && cd traxo-agente
 pnpm install
 pnpm db:generate          # genera el cliente de Prisma (pnpm build también lo hace)
 pnpm dev                  # API en http://localhost:8787

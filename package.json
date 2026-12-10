@@ -32,13 +32,13 @@
     "typescript": "~6.0.3",
     "vitest": "^5.0.5"
   },
-  "homepage": "https://github.com/Hainrixz/traxo-agente#readme",
+  "homepage": "https://github.com/soyenriquerocha/traxo-agente#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Hainrixz/traxo-agente.git"
+    "url": "git+https://github.com/soyenriquerocha/traxo-agente.git"
   },
   "bugs": {
-    "url": "https://github.com/Hainrixz/traxo-agente/issues"
+    "url": "https://github.com/soyenriquerocha/traxo-agente/issues"
   },
   "keywords": [
     "agent",
